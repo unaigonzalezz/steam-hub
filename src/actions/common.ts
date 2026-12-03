@@ -17,6 +17,7 @@ import { getInstalledGames, getInstallingGames, sortGames, type SortOrder } from
  */
 const PROFILE_BY_DEVICE: Partial<Record<DeviceType, string>> = {
   [DeviceType.StreamDeck]: "Steam Hub",
+  [DeviceType.StreamDeckMini]: "Steam Hub Mini",
   [DeviceType.StreamDeckXL]: "Steam Hub XL",
   [DeviceType.StreamDeckPlus]: "Steam Hub +",
   [DeviceType.StreamDeckPlusXL]: "Steam Hub + XL",
