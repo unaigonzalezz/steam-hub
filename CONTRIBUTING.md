@@ -60,7 +60,7 @@ Grid sizes below come straight from the installed SDK
 | `DeviceType` | Device | Keys / layout | Status |
 |---|---|---|---|
 | `0` | Stream Deck (original / MK2) | 15 keys, 5x3 | ✅ Has a profile |
-| `1` | Stream Deck Mini | 6 keys, 3x2 | ❌ Missing, high priority |
+| `1` | Stream Deck Mini | 6 keys, 3x2 | ✅ Has a profile |
 | `2` | Stream Deck XL | 32 keys, 8x4 | ✅ Has a profile |
 | `9` | Stream Deck Neo | 8 keys (4x2) + touch strip | ❌ Missing, high priority |
 | `7` | Stream Deck + | 8 keys (4x2) + 4 dials + touch strip | ✅ Has a profile |

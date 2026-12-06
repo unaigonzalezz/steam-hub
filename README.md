@@ -87,7 +87,7 @@ Each key can also be pointed at one of your **Steam collections** instead of the
 
 Set to **Open Steam Hub profile**, the key is the way in instead: press it and it jumps straight to the games profile, handy as the one "open my library" key on a device's main profile. A newly dragged key starts like this, and so do keys set up before the Key option existed with no number, so existing entry keys keep working.
 
-> The original Stream Deck, the MK2, the Stream Deck XL, the Stream Deck +, and the Stream Deck + XL ship with a ready-made profile today. See [Requirements](#requirements) and [Contributing](#contributing) if you own another Elgato device.
+> The original Stream Deck, the MK2, the Stream Deck Mini, the Stream Deck XL, the Stream Deck +, and the Stream Deck + XL ship with a ready-made profile today. See [Requirements](#requirements) and [Contributing](#contributing) if you own another Elgato device.
 
 ### Library Page
 
@@ -155,7 +155,7 @@ Opens one specific game's store page, Community Hub, or uninstall dialog, using 
 
 > The live status border, Now Playing, and Play Timer currently rely on a Windows-only source for Steam's running/updating state. On macOS, games still launch and show their art normally, just without the live status.
 
-> Right now, the original Stream Deck, the MK2, the Stream Deck XL, the Stream Deck +, and the Stream Deck + XL have a ready-made "Show installed games" profile bundled with the plugin. Other devices (Mini, Neo, Studio, ...) can still use every action, they just need their keys set up by hand, or a profile contributed by someone who owns that device. See [CONTRIBUTING.md](CONTRIBUTING.md).
+> Right now, the original Stream Deck, the MK2, the Stream Deck Mini, the Stream Deck XL, the Stream Deck +, and the Stream Deck + XL have a ready-made "Show installed games" profile bundled with the plugin. Other devices (Neo, Studio, ...) can still use every action, they just need their keys set up by hand, or a profile contributed by someone who owns that device. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
